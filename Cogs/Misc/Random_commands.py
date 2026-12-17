@@ -35,7 +35,7 @@ class Random_commands(commands.Cog):
     @commands.command()
     async def blowup(self, ctx):
         await ctx.send("https://tenor.com/view/cat-explode-cat-explode-mike-interpol-gif-13503338605162614186")
-    @commands.command()
+    @commands.command(aliases=["incelin"])
     async def alusin(self, ctx):
         responses = ("Ella quiere conmigo pero nah", "Se lo tienen muy creido, no tienen ni idea",
                      "Le ganaria a campeones de tekken masheando botones",
@@ -48,7 +48,8 @@ class Random_commands(commands.Cog):
                     "He llegado al punto en que si me importas te pregunto porque, si no,en visto y .",
                     "Nos deberian pagar por ver los partidos de Las Palmas",
                     "Han despertado a un monstruo...",
-                    "NECESITO BESTIA YA")
+                    "NECESITO BESTIA YA",
+                    "La mayoría de mujeres son víboras (venga funenme ahora)")
         
         await ctx.send(f'"*{random.choice(responses)}"*')
 
